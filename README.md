@@ -11,7 +11,14 @@ The Toolkit opens in your browser, with a **PM** in the menu bar.
 
 **Updating:** quit the Toolkit from the PM menu first. Your settings and logs are kept. If you had the older version that installed through Terminal, they are copied into the new app the first time it opens, and it asks if the old version can go to the Trash.
 
-Needs macOS 13 or newer and Pro Tools 2025.6 or newer. Current build: build 106.
+Needs macOS 13 or newer and Pro Tools 2025.6 or newer. Current build: build 108.
+
+## New in build 108
+
+- **All tools:** a new look.
+- **Comp Match:** comps the track you select in Pro Tools, and shows the waveforms of the takes with the parts that go into the comp marked. Not yet tried on real takes in Pro Tools.
+- **DAW Converter 1.0.5:** a guide that shows where your session can go. Fader levels, hardware outputs, the click and the pan law now carry over right to Logic Pro and Ableton Live.
+- **Recall, P16-M Mixers:** scribble strips to print, as a PDF or a Word file, in five fonts.
 
 ## New in build 106
 
