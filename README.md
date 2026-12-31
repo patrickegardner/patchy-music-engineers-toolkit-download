@@ -9,9 +9,16 @@ Five tools for recording and mix engineers, in one Mac app: **Take Counter** (co
 
 The Toolkit opens in your browser, with a **PM** in the menu bar.
 
-**Updating:** quit the Toolkit from the PM menu first. Your settings and logs are kept. If you had the older version that installed through Terminal, they are copied into the new app the first time it opens, and it asks if the old version can go to the Trash.
+**Updating:** from build 109 on, the Toolkit updates itself. Coming from an older build, quit the Toolkit from the PM menu, then download and install it as above. Your settings and logs are kept. If you had the older version that installed through Terminal, they are copied into the new app the first time it opens, and it asks if the old version can go to the Trash.
 
-Needs macOS 13 or newer and Pro Tools 2025.6 or newer. Current build: build 108.
+Needs macOS 13 or newer and Pro Tools 2025.6 or newer. Current build: build 109.
+
+## New in build 109
+
+- **The Toolkit updates itself from now on.** It looks for a new build every few hours, downloads and checks it, and then offers **Restart to Update** in the PM menu and on the module select screen. If you don't choose it, the new build goes in when you quit, or once the Toolkit hasn't been used for a while. It never restarts while a session is open in Pro Tools or takes are being counted. You can turn this off in the PM menu (**Update Automatically**).
+- **On build 108 or older:** download build 109 yourself, this one time. After that it's automatic.
+- **Comp Match:** the scores on the picked takes are easier to read.
+- **DAW Converter:** a new footer.
 
 ## New in build 108
 
