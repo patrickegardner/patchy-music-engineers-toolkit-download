@@ -11,12 +11,19 @@ The Toolkit opens in your browser, with a **PM** in the menu bar.
 
 **Updating:** from build 109 on, the Toolkit updates itself. Coming from an older build, quit the Toolkit from the PM menu, then download and install it as above. Your settings and logs are kept. If you had the older version that installed through Terminal, they are copied into the new app the first time it opens, and it asks if the old version can go to the Trash.
 
-Needs macOS 13 or newer and Pro Tools 2025.6 or newer. Current build: build 109.
+Needs macOS 13 or newer and Pro Tools 2025.6 or newer. Current build: build 110.
+
+## New in build 110
+
+- **Comp Match: Edit drums (new).** Select all your drum tracks in Pro Tools, open Comp Match and press **Edit drums**. It lines up the comp they're showing with the grid, all tracks together, on new "BD" playlists, so your untimed comp stays as it is. It doesn't pick drum takes. Not yet tried on a full song.
+  - It needs a Pro Tools fade preset called **Patchy 3 ms** (a 3 ms equal-power crossfade), or another preset you name under Advanced.
+  - The first time, macOS asks if the Toolkit may control System Events: click **Allow**.
+- **DAW Converter:** a fader at -6.0 dB in Pro Tools now reads -6.0 in Logic Pro.
 
 ## New in build 109
 
 - **The Toolkit updates itself from now on.** It looks for a new build every few hours, downloads and checks it, and then offers **Restart to Update** in the PM menu and on the module select screen. If you don't choose it, the new build goes in when you quit, or once the Toolkit hasn't been used for a while. It never restarts while a session is open in Pro Tools or takes are being counted. You can turn this off in the PM menu (**Update Automatically**).
-- **On build 108 or older:** download build 109 yourself, this one time. After that it's automatic.
+- **On build 108 or older:** download the newest build yourself, this one time. After that it's automatic.
 - **Comp Match:** the scores on the picked takes are easier to read.
 - **DAW Converter:** a new footer.
 
